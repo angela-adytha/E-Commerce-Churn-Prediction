@@ -169,8 +169,6 @@ Key findings from the analysis include:
 * Machine learning can help prioritize customers who require retention attention.
 * Optimizing for Recall and F2-Score supports the business objective of minimizing missed potential churners.
 
-> **Note:** Insert the specific numerical findings and most important features from the final notebook analysis here.
-
 ### 6.2 Actionable Recommendations
 
 Based on the analysis and churn prediction results, the business should:
@@ -205,7 +203,7 @@ The ultimate goal is to **move from reactive retention to proactive customer ret
 
 ## 8. Contact
 
-* **Name:** Mika Mahaputra
-* **Email:** [Your Email]
-* **LinkedIn:** [Your LinkedIn]
-* **GitHub:** [Your GitHub]
+* **Name:** Angela Adytha Putri, Mika Mahaputra
+* **Email:** angel.adytha@gmail.com
+* **LinkedIn:** [www.linkedin.com/in/angela-adytha-putri-a8b6082b9](https://www.linkedin.com/in/angela-adytha-putri-a8b6082b9/)
+* **GitHub:** [github.com/angela-adytha](https://github.com/angela-adytha)
